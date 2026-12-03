@@ -106,7 +106,7 @@ hash = "12a2dea650e44984dc663f5166cc2ba46dfd3e39100ae27a89a67633dccb59c3"
 
 [[files]]
 file = "config/fml.toml"
-hash = "fcfd3bfb9eb16c7b29ef4b68893582f459dac12f3a87ea4f03a99d09c2c8706d"
+hash = "cc3b30e9056521be24c8d8151e348ea1a6425d1eea5a560456f4cb45b1e7f7bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -17621,6 +17621,10 @@ file = "configureddefaults/config/shetiphiancore.toml"
 hash = "a85dcd484bd8efd18207a7f0700c2ce6d700eedaa1b4677067d65031498327fd"
 
 [[files]]
+file = "configureddefaults/config/shouldersurfing-client.toml"
+hash = "6fb77e725647b38573c1cf1b288073199b952a0b3ae22a5c29fb109932e0f87e"
+
+[[files]]
 file = "configureddefaults/config/smallships-client.toml"
 hash = "0cc644d823e2038546b7ea7047e8f153c12b75ca1101d17f5cdf04ca26c21e37"
 
@@ -17846,7 +17850,7 @@ hash = "251f0ef1974ff96a59f79aabe721ff5954ae823f907375b652021ffbf05d0cd3"
 
 [[files]]
 file = "configureddefaults/keys.txt"
-hash = "bdc70815e071163eecd2467c27876c4eeaea378593687217b3e5238d447ebf90"
+hash = "9cb47db759c734a7e7e19f2db6f67646ef48253a1039804b210ac5252199a995"
 
 [[files]]
 file = "configureddefaults/options.justenoughkeys.txt"
@@ -17854,7 +17858,7 @@ hash = "cc1bcccb22aaf4aaf533db1c5d1079ffc7e8bf06437d84a1aaa758c31167f6b0"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "2d2fa00e3fd0226e5eec72f35cb96687a034de7be004ed0726e7a529fb452a68"
+hash = "f88a4eb55202010aa9b14d402690ddf2f24cd5d94d9cf4b55437a18a63b3eee2"
 
 [[files]]
 file = "configureddefaults/servers.dat"
@@ -21758,7 +21762,7 @@ hash = "3522625d167af3d141acaea353cdb291721b79a3ae5aa2d102641ed43f30996c"
 
 [[files]]
 file = "kubejs/server_scripts/vh_compat/advancedae/recipes.js"
-hash = "f0870228b8544c8e4462e2e97e9a3e3a224ed5a51d57f1ac988e5b463b47ab0f"
+hash = "59cb25c47464b925b2c7289418727516689ce22a4005ea0804b7dd0ee22224be"
 
 [[files]]
 file = "kubejs/server_scripts/vh_compat/advancedperipherals/recipes.js"
@@ -22553,11 +22557,6 @@ metafile = true
 [[files]]
 file = "mods/better-ping-display.pw.toml"
 hash = "91510269d5a967725153ce06893a97bca2333b4fe15ab1bd7547c38c6f0403db"
-metafile = true
-
-[[files]]
-file = "mods/better-third-person.pw.toml"
-hash = "ba01e65f58fa0a9c56fdc580ff6a4cf1addc7862d93fba6d39e40e83f4679e93"
 metafile = true
 
 [[files]]
@@ -24176,6 +24175,11 @@ hash = "9b9f5b927953883b00bb72ec6e81c9609652b051648e9c38b3ed87fa862ff609"
 metafile = true
 
 [[files]]
+file = "mods/shoulder-surfing-reloaded.pw.toml"
+hash = "0ed1f8bdd97292e3a54c8ec140024de3f7e89df87626d28c32a9771b8547abe3"
+metafile = true
+
+[[files]]
 file = "mods/shulker.pw.toml"
 hash = "3b79cfa0bfe56749ea15c3d752b88816ec0e5f05faa2325e5dab0e66ab916a3d"
 metafile = true
@@ -24207,7 +24211,7 @@ metafile = true
 
 [[files]]
 file = "mods/skin-layers-3d.pw.toml"
-hash = "230186dbeefdce2c81b87369d73f7bcf954681b4b17e77944d44d37e3bc079bf"
+hash = "a23816a4e7d039357babc40739d7725aa0b66ec90d92d8aa492902e6e4cd30a3"
 metafile = true
 
 [[files]]
@@ -24527,7 +24531,7 @@ metafile = true
 
 [[files]]
 file = "mods/wolds-vaults-official-mod.pw.toml"
-hash = "09da4c3e972072ea8a9572bac758f5f04d66e0ea8775fb9bfe801586e8be24d5"
+hash = "e0dbd6f64c4413d56bbff4aaa66a46a957db868e4df91cdd69a334c6cdf3f172"
 metafile = true
 
 [[files]]
